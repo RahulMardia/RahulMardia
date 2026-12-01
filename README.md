@@ -1,7 +1,7 @@
 <div align="center">
 
 # 💫 Hi there, I'm Rahul Mardia 👋 
-### Software Developer &bull; Full-Stack & React Native Specialist &bull; AI / ML Enthusiast
+### Software Developer &bull; Full-Stack & React Native Specialist &bull; AI / ML Enthusiast 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rahulmardia.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://rahulmardia.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rahulmardia/)
