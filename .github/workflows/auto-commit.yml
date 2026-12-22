@@ -1,0 +1,30 @@
+
+name: Daily README Commit
+
+on:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  auto-commit:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update README
+        run: |
+          sed -i '/^Last updated:/d' README.md
+          echo "Last updated: $(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M:%S IST')" >> README.md
+
+      - name: Commit and Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Daily automated README update"
+          git push
