@@ -14,7 +14,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout Repository
+        uses: actions/checkout@v4
 
       - name: Update README
         run: |
@@ -23,8 +24,12 @@ jobs:
 
       - name: Commit and Push
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "RahulMardia"
+          git config user.email "97388972+RahulMardia@users.noreply.github.com"
+
           git add README.md
-          git commit -m "Daily automated README update"
-          git push
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: automated daily README update"
+            git push
+          fi
